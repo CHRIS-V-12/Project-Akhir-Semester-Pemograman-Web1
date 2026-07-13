@@ -1,0 +1,215 @@
+/* Pengaturan Dasar */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;        /* Mengatur box-sizing agar padding dan border tidak mempengaruhi ukuran elemen */
+     font-family: 'Segoe UI', sans-serif;   /* Mengatur font default untuk seluruh elemen */
+     scroll-behavior: smooth;   /* Mengatur perilaku scroll agar halus saat navigasi ke anchor */
+ }
+ :root {
+     --utama: #2c3e50;      /* Warna utama untuk tema gelap */
+     --aksen: #e67e22;    /* Warna aksen untuk elemen penting */
+     --putih: #ffffff;   /* Warna putih untuk teks dan latar belakang */
+     --abu: #f4f4f4;    /* Warna abu-abu untuk latar belakang sekunder */
+ }
+ body {
+     line-height: 1.6;  /* Mengatur jarak antar baris teks agar lebih mudah dibaca */
+     color: #333;   /* Warna teks default untuk seluruh halaman */
+ }
+ /* Navigasi */
+ .navbar {
+     background: var(--utama);
+     padding: 1rem 5%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;   /* Mengatur posisi navbar agar tetap di atas saat di-scroll */
+     position: sticky; /* Menggunakan sticky untuk membuat navbar tetap di atas saat di-scroll */
+     top: 0;    /* Menentukan jarak dari atas viewport */
+     z-index: 100;  /* Memberikan prioritas tinggi agar navbar tetap terlihat di atas elemen lain */
+ }
+ .nav-logo {
+     color: var(--putih);       /* Warna teks logo navigasi */
+     text-decoration: none;     /* Menghapus garis bawah pada teks logo */
+     font-size: 1.3rem;         /* Mengatur ukuran font logo navigasi */
+     font-weight: bold;         /* Membuat teks logo navigasi menjadi tebal */
+ }
+ .nav-links {
+     list-style: none;          /* Menghapus bullet points pada daftar navigasi */
+     display: flex;             /* Mengatur daftar navigasi agar ditampilkan secara horizontal */
+     gap: 1.5rem;               /* Memberikan jarak antar item navigasi */
+ }
+ .nav-links a {
+     color: var(--putih);       /* Warna teks link navigasi */
+     text-decoration: none;     /* Menghapus garis bawah pada link navigasi */
+     transition: color 0.3s;    /* Menambahkan transisi warna saat hover */ 
+ }
+ .nav-links a:hover {
+     color: var(--aksen);          /* Mengubah warna link navigasi saat hover */
+ }
+ .menu-toggle {
+     display: none;                 /* Menyembunyikan tombol menu pada layar besar */
+     color: var(--putih);           /* Warna ikon menu toggle */
+     font-size: 1.5rem;             /* Mengatur ukuran ikon menu toggle */
+     cursor: pointer;               /* Mengubah kursor menjadi pointer saat hover pada ikon menu toggle */
+ }
+ /* Bagian Umum */
+ .section {
+     padding: 4rem 5%;              /* Memberikan padding pada bagian-bagian utama halaman */
+     max-width: 1200px;                 /* Mengatur lebar maksimum untuk konten agar tetap rapi pada layar besar */
+     margin: 0 auto;                /* Memusatkan konten secara horizontal */
+ }
+ .section h2 {
+     text-align: center;            /* Mengatur judul bagian agar berada di tengah */
+     color: var(--utama);           /* Warna teks judul bagian */
+     margin-bottom: 2.5rem;         /* Memberikan jarak bawah pada judul bagian */
+     font-size: 2rem;               /* Mengatur ukuran font judul bagian */
+     border-bottom: 3px solid var(--aksen);     /* Memberikan garis bawah pada judul bagian */
+     padding-bottom: 0.5rem;        /* Memberikan jarak antara teks judul dan garis bawah */
+     display: inline-block;         /* Mengatur judul bagian agar hanya selebar teksnya */
+     margin-left: 50%;              /* Mengatur posisi judul bagian agar berada di tengah secara horizontal */
+     transform: translateX(-50%);   /* Menggeser judul bagian ke kiri sebesar 50% dari lebar elemen untuk memusatkannya */
+ }
+ .btn {
+     display: inline-block;            /* Mengatur tombol agar ditampilkan sebagai elemen inline-block */
+     background: var(--aksen);          /* Warna latar belakang tombol */
+     color: var(--putih);           /* Warna teks tombol */
+     padding: 0.8rem 1.5rem;            /* Memberikan padding pada tombol untuk membuatnya lebih besar dan mudah diklik */
+     border-radius: 5px;            /* Membuat sudut tombol menjadi melengkung */
+     text-decoration: none;       /* Menghapus garis bawah pada teks tombol */
+     transition: background 0.3s;   /* Menambahkan transisi warna latar belakang saat hover */
+     border: none;                  /* Menghapus border default pada tombol */
+     cursor: pointer;               /* Mengubah kursor menjadi pointer saat hover pada tombol */
+ }
+ .btn:hover {
+     background: #d35400;
+ }
+ /* Home */
+ .home {
+     background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('bg.jpg') center/cover;     /* Mengatur latar belakang dengan gradien dan gambar */
+     color: var(--putih);           /* Warna teks pada bagian home */
+     text-align: center;            /* Mengatur teks agar berada di tengah */
+     padding: 8rem 5%;              /* Memberikan padding pada bagian home untuk membuatnya lebih tinggi dan memberikan ruang kosong */
+ }
+ .home h1 {
+     font-size: 2.5rem;                 /* Mengatur ukuran font judul utama pada bagian home */
+     margin-bottom: 1rem;               /* Memberikan jarak bawah pada judul utama untuk memisahkannya dari teks deskripsi */
+ }
+ .home span {
+     color: var(--aksen);           /* Warna teks pada elemen span untuk menonjolkan kata-kata penting */
+ }
+ /* About */
+ .about-content {                       
+     display: flex;                 /* Mengatur konten about agar ditampilkan secara fleksibel */
+     gap: 2rem;                     /* Memberikan jarak antara elemen-elemen dalam konten about */
+     align-items: center;          /* Mengatur elemen-elemen dalam konten about agar sejajar secara vertikal */ 
+     flex-wrap: wrap;               /* Mengizinkan elemen-elemen dalam konten about untuk membungkus ke baris berikutnya jika ruang tidak cukup */
+     justify-content: center;       /* Mengatur elemen-elemen dalam konten about agar berada di tengah secara horizontal */
+     text-align: center;            /* Mengatur teks dalam konten about agar berada di tengah */
+ }
+ .profile-img {
+     width: 250px;                  /* Mengatur lebar gambar profil */
+     height: 250px;                 /* Mengatur tinggi gambar profil */
+     border-radius: 50%;                /* Membuat gambar profil menjadi lingkaran */
+     object-fit: cover;             /* Mengatur gambar agar tetap proporsional dan menutupi area yang ditentukan */
+     border: 5px solid var(--aksen);            /* Memberikan border pada gambar profil dengan warna aksen */
+ }
+ /* Skills */
+ .skills-grid {
+     display: grid;     /* Mengatur konten skills agar ditampilkan dalam bentuk grid */
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Mengatur jumlah kolom dalam grid skills agar otomatis menyesuaikan dengan lebar layar dan memiliki lebar minimum 250px */
+     gap: 1.5rem;       /* Memberikan jarak antara elemen-elemen dalam grid skills */
+ }
+ .skill-card {
+     background: var(--abu); /* Warna latar belakang kartu skill */
+     padding: 1.5rem; /* Memberikan padding pada kartu skill untuk memberikan ruang di dalamnya */
+     border-radius: 8px; /* Membuat sudut kartu skill menjadi melengkung */
+ }
+ .bar {
+     width: 100%; /* Mengatur lebar bar skill agar sesuai dengan lebar kartu skill */
+     height: 10px; /* Mengatur tinggi bar skill */
+     background: #ddd; /* Warna latar belakang bar skill */
+     border-radius: 5px; /* Membuat sudut bar skill menjadi melengkung */
+     margin-top: 0.5rem; /* Memberikan jarak atas pada bar skill untuk memisahkannya dari teks judul skill */
+     overflow: hidden; /* Mengatur overflow agar isi bar skill tidak melampaui batasnya */
+ }
+ .fill {
+     height: 100%; /* Mengatur tinggi isi bar skill agar sesuai dengan tinggi bar skill */
+ }
+ .public-speaking { width: 90%; background: #e34c26; }
+ .microsoft-office { width: 70%; background: #264de4; }
+ .desain-grafis { width: 80%; background: #f0db4f; }
+ .bahasa-inggris { width: 65%; background: #9b59b6; }
+ /* Portfolio */
+ .portfolio-grid {
+     display: grid; /* Mengatur konten portfolio agar ditampilkan dalam bentuk grid */
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Mengatur jumlah kolom dalam grid portfolio agar otomatis menyesuaikan dengan lebar layar dan memiliki lebar minimum 300px */
+     gap: 1.5rem; /* Memberikan jarak antara elemen-elemen dalam grid portfolio */
+ }
+ .port-card {
+     background: var(--abu); /* Warna latar belakang kartu portfolio */
+     padding: 2rem; /* Memberikan padding pada kartu portfolio untuk memberikan ruang di dalamnya */
+     border-radius: 8px; /* Membuat sudut kartu portfolio menjadi melengkung */
+     text-align: center; /* Mengatur penjajaran teks di tengah */
+     transition: transform 0.3s; /* Menambahkan efek transisi saat hover */
+ }
+ .port-card:hover {
+     transform: translateY(-5px); /* Menggerakkan kartu portfolio ke atas saat dihover */
+ }
+ /* Gallery */
+ .gallery-grid {
+     display: grid; /* Mengatur konten gallery agar ditampilkan dalam bentuk grid */
+     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));   /* Mengatur jumlah kolom dalam grid gallery agar otomatis menyesuaikan dengan lebar layar dan memiliki lebar minimum 200px */
+     gap: 1rem; /* Memberikan jarak antara elemen-elemen dalam grid gallery */
+ }
+ .gallery-grid img {
+     width: 100%;   /* Mengatur lebar gambar agar sesuai dengan lebar kolom grid */
+     height: 200px; /* Mengatur tinggi gambar agar tetap konsisten */
+     object-fit: cover; /* Mengatur gambar agar tetap proporsional dan menutupi area yang ditentukan */
+     border-radius: 8px; /* Membuat sudut gambar menjadi melengkung */
+     transition: transform 0.3s; /* Menambahkan efek transisi saat hover */
+ }
+ .gallery-grid img:hover {
+     transform: scale(1.05);    /* Memperbesar gambar saat dihover */
+ }
+ /* Contact */
+ #contact-form {
+     max-width: 600px;      /* Mengatur lebar maksimum form kontak agar tetap rapi pada layar besar */
+     margin: 0 auto 2rem;   /* Memusatkan form kontak secara horizontal dan memberikan jarak bawah */
+     display: flex;         /* Mengatur form kontak agar ditampilkan secara fleksibel */
+     flex-direction: column;        /* Mengatur arah elemen dalam form kontak agar vertikal */
+     gap: 1rem;             /* Memberikan jarak antar elemen dalam form kontak */
+ }
+ #contact-form input, #contact-form textarea {
+     padding: 0.8rem;           /* Memberikan padding pada input dan textarea agar lebih nyaman digunakan */
+     border: 1px solid #ddd;    /* Memberikan border tipis pada input dan textarea */
+     border-radius: 5px;        /* Membuat sudut input dan textarea menjadi melengkung */
+     font-size: 1rem;           /* Mengatur ukuran font pada input dan textarea agar mudah dibaca */
+ }
+ .contact-info {
+     text-align: center;        /* Mengatur teks informasi kontak agar berada di tengah */
+     line-height: 2;            /* Mengatur jarak antar baris teks informasi kontak agar lebih mudah dibaca */
+ }
+ /* Footer */
+ footer {
+     background: var(--utama);  /* Warna latar belakang footer */
+     color: var(--putih);       /* Warna teks footer */
+     text-align: center;        /* Mengatur teks footer agar berada di tengah */
+     padding: 1.5rem;           /* Memberikan padding pada footer untuk memberikan ruang di dalamnya */
+ }
+ /* Tampilan HP */
+ @media (max-width: 768px) {        /* Mengatur tampilan untuk layar dengan lebar maksimum 768px (umumnya perangkat mobile) */
+     .menu-toggle { display: block; }   /* Menampilkan tombol menu pada layar kecil */
+     .nav-links {
+         position: absolute;        /* Mengatur posisi daftar navigasi agar berada di atas konten lain */
+         top: 100%;                     /* Menempatkan daftar navigasi tepat di bawah navbar */
+         left: -100%;               /* Menyembunyikan daftar navigasi di luar layar secara horizontal */
+         flex-direction: column;        /* Mengatur arah elemen dalam daftar navigasi agar vertikal */
+         background: var(--utama);      /* Warna latar belakang daftar navigasi */
+         width: 100%;                   /* Mengatur lebar daftar navigasi agar sesuai dengan lebar layar */
+         padding: 1rem;             /* Memberikan padding pada daftar navigasi untuk memberikan ruang di dalamnya */
+         transition: left 0.3s;         /* Menambahkan efek transisi saat daftar navigasi muncul atau menghilang */
+     }
+     .nav-links.active { left: 0; }     /* Menampilkan daftar navigasi saat tombol menu diaktifkan */
+     .home h1 { font-size: 2rem; }      /* Mengatur ukuran font judul utama pada bagian home agar lebih kecil pada layar kecil */
+     .about-content { flex-direction: column; text-align: center; }     /* Mengatur arah elemen dalam konten about agar vertikal dan teks berada di tengah pada layar kecil */
+ }

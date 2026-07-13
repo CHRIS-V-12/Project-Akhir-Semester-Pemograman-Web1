@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+ <html lang="id">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Website Pribadi - Risto Malik</title>
+     <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+     <!-- Navigasi Menu -->
+     <nav class="navbar">
+         <div class="nav-logo">MyWebsite</div>
+         <ul class="nav-links">
+             <li><a href="#home">Home</a></li>
+             <li><a href="#about">About</a></li>
+             <li><a href="#skills">Skills</a></li>
+             <li><a href="#portfolio">Portfolio</a></li>
+             <li><a href="#gallery">Gallery</a></li>
+             <li><a href="#contact">Contact</a></li>
+         </ul>
+         <div class="menu-toggle">☰</div>
+     </nav>
+     <!-- Bagian Home -->
+     <section id="home" class="section home">
+         <div class="home-content">
+             <h1>Halo, Saya <span>Risto Malik</span></h1>
+             <p>Mahasiswa Amik Luwuk Banggai | Komputerisasi Akuntansi</p>
+             <a href="#about" class="btn">Kenali Saya Lebih Lanjut</a>
+         </div>
+     </section>
+     <!-- Bagian About -->
+     <section id="about" class="section about">
+         <h2>Tentang Saya</h2>
+         <div class="about-content">
+             <img src="fotoprofil.jpeg" alt="Foto Saya" class="profile-img" width="200">
+             <p>Saya adalah mahasiswa yang sedang belajar pemrograman web. Saya suka membuat desain sederhana dan mempelajari hal baru tentang teknologi, dan bercita-cita menjadi pengembang web yang handal.</p>
+         </div>
+     </section>
+     <!-- Bagian Skills -->
+     <section id="skills" class="section skills">
+         <h2>Keahlian Saya</h2>
+         <div class="skills-grid">
+             <div class="skill-card">
+                 <h3>Public Speaking</h3>
+                 <div class="bar"><div class="fill public-speaking">90%</div></div>
+             </div>
+             <div class="skill-card">
+                 <h3>Microsoft Office</h3>
+                 <div class="bar"><div class="fill microsoft-office">70%</div></div>
+             </div>
+             <div class="skill-card">
+                 <h3>Desain Grafis</h3>
+                 <div class="bar"><div class="fill desain-grafis">80%</div></div>
+             </div>
+             <div class="skill-card">
+                 <h3>Bahasa Inggris</h3>
+                 <div class="bar"><div class="fill bahasa-inggris">65%</div></div>                  
+             </div>
+         </div>
+     </section>
+     <!-- Bagian Portfolio (3 Proyek) -->
+     <section id="portfolio" class="section portfolio">
+         <h2>Portofolio Saya</h2>
+         <div class="portfolio-grid">
+             <div class="port-card">
+                 <h3>Proyek 1: Halaman Profil</h3>
+                 <p>Membuat halaman profil sederhana menggunakan HTML & CSS</p>
+                 <img src="karya3.jpg" alt="Karya3" width="200">
+             </div>
+             <div class="port-card">
+                 <h3>Proyek 2: Desain Kemasan Snack</h3>
+                 <p>Mendesain kemasan produk snack dengan tema UMKM</p>
+                 <img src="karya2.jpg" alt="Karya2" width="200">
+             </div>
+             <div class="port-card">
+                 <h3>Proyek 3: Membuat Logo Sendiri</h3>
+                 <p>Membuat logo inisial nama di aplikasi CorelDRAW</p>
+                 <img src="karya1.jpg" alt="Karya1" width="200">
+             </div>
+         </div>
+     </section>
+     <!-- Bagian Gallery (6 Foto) -->
+     <section id="gallery" class="section gallery">
+         <h2>Galeri Foto</h2>
+         <div class="gallery-grid">
+             <img src="galeri1.jpeg" alt="galeri 1" width="200">
+             <img src="galeri2.jpeg" alt="galeri 2" width="200">
+             <img src="galeri3.jpeg" alt="galeri 3" width="200">
+             <img src="galeri4.jpeg" alt="galeri 4" width="200">
+             <img src="galeri5.jpeg" alt="galeri 5" width="200">
+             <img src="galeri6.jpeg" alt="galeri 6" width="200">
+         </div>
+     </section>
+     <!-- Bagian Contact -->
+     <section id="contact" class="section contact">
+         <h2>Hubungi Saya</h2>
+         <form id="contact-form">
+             <input type="text" placeholder="Nama Kamu" required>
+             <input type="email" placeholder="Email Kamu" required>
+             <textarea placeholder="Pesan Kamu" rows="5" required></textarea>
+             <button type="submit" class="btn">Kirim Pesan</button>
+         </form>
+         <div class="contact-info">
+             <p>📧 Email: malikristo780@gmail.com</p>
+             <p>📱 WhatsApp: 0822-9152-1188</p>
+             <p>📍 Lokasi: Banggai, Sulawesi tengah</p>
+         </div>
+     </section>
+     <!-- Footer -->
+     <footer>
+         <p>&copy; 2026 Risto Malik. Semua Hak Dilindungi.</p>
+     </footer>
+     <script src="script.js"></script>
+ </body>
+ </html>
